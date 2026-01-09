@@ -2,7 +2,7 @@
 	+ This file defines the class Image that allows to manipulate images.
 	+ It defines all the need operators for Color and Image
 */
-
+// hh
 #pragma once
 
 #include <string.h>
